@@ -13,6 +13,14 @@ This project involves a comprehensive analysis of over 98,000 flight records to 
 - **Libraries:** Pandas, NumPy, Matplotlib, Seaborn
 - **Environment:** Google Colab / Jupyter Notebook
 
+- ### 🛠 Sample Code (Data Visualization)
+```python
+# Flight Status Distribution
+plt.figure(figsize=(8,8))
+df['Flight Status'].value_counts().plot(kind='pie', autopct='%1.1f%%')
+plt.title('Flight Status Overview')
+plt.show()
+
 ## 📂 Project Structure
 - `Airline_Dataset_Analysis.ipynb`: The main Python notebook containing code for cleaning and visualization.
 - `Aviation_Data_Analysis_Report.pdf`: A professional executive summary of the project.
